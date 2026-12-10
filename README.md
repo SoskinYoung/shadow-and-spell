@@ -1,18 +1,19 @@
-# Název projektu: Shadow & Spell: Arcane Blade
+# Shadow & Spell: Arcane Blade
 
-* **Autor:** Alexandr Šoška
-* **Rok:** 2026
-* **Škola:** Střední škola
-* **Obor:** Informační technologie
-* **Licence:** MIT License
+Rychlá 2D pixel art akční plošinovka v temné fantasy. Kombinuj sekání mečem s ohnivými kouzly, poraz temného pána a vrať světu světlo.
 
----
+## Spuštění
+Otevři `index.html` v prohlížeči (dvojklik). Žádná instalace není potřeba.
 
-## Popis projektu
-Shadow & Spell je dynamická 2D akční plošinovka (skákačka), ve které se hráč v roli osamělého hrdiny prodírá temným světem. Hra kombinuje rychlý boj na blízko pomocí meče, sesílání ohnivé a bleskové magie na dálku a přesné skákání přes nebezpečné překážky a propasti.
+## Ovládání
+| Klávesa | Akce |
+|---|---|
+| ← → / A D | pohyb |
+| W / ↑ / Mezerník | skok (dvojskok) |
+| Shift | dash |
+| J | sek mečem |
+| K | ohnivá koule (20 many) |
+| Enter | start / další pokus |
 
----
-
-##  Rozcestník (Obsah)
-1. [01 - Ideový plán](./01-ideovy-plan/README.md)
-
+## Technologie
+HTML5 Canvas, JavaScript, WebAudio. Verzování: Git + GitHub.
